@@ -126,3 +126,6 @@ Real estate segment: suburban_growth
 # EXAMPLE 
 <img width="5973" height="8261" alt="olympic_peninsula_washington_analysis" src="https://github.com/user-attachments/assets/ae2b529a-17c0-450f-a5aa-c35da14436c4" />
 
+PS: THIS SCRIPT GENERATES RESULTS IN .csv FORMAT (SPREADSHEET)
+
+By Gleaphe 2025 .
